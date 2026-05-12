@@ -105,7 +105,7 @@ function Landing({ onLogin, onAudit }) {
   const feats = [
     ["⚡","Performance","Real Core Web Vitals — LCP, CLS, TBT, FCP"],
     ["🔍","SEO Analysis","Meta, headings, schema, canonicals, links"],
-    ["🤖","AI Review","Claude analyzes pages for UX & accessibility"],
+    ["🤖","Audit Review","Free audit analyzes pages for UX & accessibility"],
     ["📱","Mobile","Cross-device layout and touch target checks"],
     ["🔒","Security","Headers, HTTPS, mixed content scan"],
     ["📊","Export","PDF, CSV, JSON with charts & recommendations"],
@@ -134,7 +134,7 @@ function Landing({ onLogin, onAudit }) {
           </span>
         </h1>
         <p style={{ fontSize: 17, color: "#64748B", lineHeight: 1.65, marginBottom: 36, maxWidth: 500, margin: "0 auto 36px" }}>
-          Analyze SEO, performance, accessibility, security and UI/UX — powered by Claude AI.
+          Analyze SEO, performance, accessibility, security and UI/UX — powered by PageSpeed Insights.
         </p>
         <div style={{ display: "flex", gap: 10, maxWidth: 540, margin: "0 auto", background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: 12, padding: 6 }}>
           <input
@@ -202,7 +202,7 @@ const STEPS = [
   "Analyzing SEO signals",
   "Checking accessibility (WCAG 2.1)",
   "Security headers & vulnerability scan",
-  "AI analysis via Claude",
+  "Audit analysis",
   "Generating comprehensive report",
   "Saving to audit history",
 ];
